@@ -58,7 +58,7 @@ Estudante de tecnologia com interesse em Engenharia de Dados, Machine Learning e
 | [DocMind AI](https://github.com/elias-ml-dev/docmind-ai) | Assistente inteligente para consulta de documentos PDF utilizando RAG, embeddings, banco vetorial e LLM. |
 | [Pipeline Turnover](https://github.com/elias-ml-dev/pipeline-turnover) | Projeto de pipeline ETL para extração, transformação, validação e armazenamento de dados de turnover. |
 | [Previsão de Consumo](https://github.com/elias-ml-dev/projeto-combustivel) | Aplicação de Machine Learning para previsão e análise de consumo de combustível com dados reais. |
-| Customer Churn | Análise exploratória de dados para identificação de padrões de cancelamento de clientes. |
+| [Customer Churn](https://github.com/elias-ml-dev/customer_churn.ipynb) | Análise exploratória de dados para identificação de padrões de cancelamento de clientes. |
 | Turno 7 | Simulador 3D de operações de estoque e expedição, desenvolvido em TypeScript com auxílio de IA. |
 
 ---
